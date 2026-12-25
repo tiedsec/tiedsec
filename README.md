@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola, soy Facundo! 👋 (`TIEDSEC`)
+# ¡Hola, soy Facundo! 👋 (`IntuiaSec`)
 
 ### 🚀 Ciberseguridad & SecOps | Linux · Python · Bash | Hardening & Automatización
 
